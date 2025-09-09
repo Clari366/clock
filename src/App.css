@@ -1,0 +1,61 @@
+/* Center everything */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #edaa94;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* Card styles with pastel colors */
+.card {
+  margin: 15px auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(225, 218, 134, 0.573);
+}
+
+.clock {
+  background: #fbb6c9; /* pastel pink */
+}
+
+.stopwatch {
+  background: #a6e6ef; /* pastel blue */
+}
+
+.timer {
+  background: #b7fabd; /* pastel green */
+}
+
+/* Buttons */
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ee1b1bd5;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  background: #7961ab;
+}
+
+input {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #6855b0;
+  margin-bottom: 10px;
+}
